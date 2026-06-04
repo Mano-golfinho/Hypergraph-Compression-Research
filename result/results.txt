@@ -1,0 +1,454 @@
+==========================================================================
+                   BENCHMARKING DATASET: iAF1260b
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 251120 bytes (0.239487 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 145168 bytes (0.138443 MB)
+  True compression ratio: 1.72986x
+
+--- 2. E-reorder ---
+  Total memory: 143820 bytes (0.137157 MB)
+  True compression ratio: 1.74607x
+
+--- 3. V-reorder ---
+  Total memory: 145336 bytes (0.138603 MB)
+  True compression ratio: 1.72786x
+
+--- 4. E&V-reorder ---
+  Total memory: 144908 bytes (0.138195 MB)
+  True compression ratio: 1.73296x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 730133 ns
+  [2/5] OneDimArray (Baseline)        : 815133 ns
+  [3/5] OneDimArray (E-reorder)       : 739041 ns
+  [4/5] OneDimArray (V-reorder)       : 609534 ns
+  [5/5] OneDimArray (E&V-reorder)     : 556034 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 410612 ns
+  [2/5] OneDimArray (Baseline)        : 3.35503e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 274177 ns
+  [4/5] OneDimArray (V-reorder)       : 339682 ns
+  [5/5] OneDimArray (E&V-reorder)     : 270694 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 2.35466e+06 ns
+  [2/5] OneDimArray (Baseline)        : 2.17331e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 2.11114e+06 ns
+  [4/5] OneDimArray (V-reorder)       : 2.16126e+06 ns
+  [5/5] OneDimArray (E&V-reorder)     : 2.0485e+06 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: email-enron
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 715016 bytes (0.681892 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 401600 bytes (0.382996 MB)
+  True compression ratio: 1.78042x
+
+--- 2. E-reorder ---
+  Total memory: 344308 bytes (0.328358 MB)
+  True compression ratio: 2.07668x
+
+--- 3. V-reorder ---
+  Total memory: 401432 bytes (0.382835 MB)
+  True compression ratio: 1.78116x
+
+--- 4. E&V-reorder ---
+  Total memory: 344116 bytes (0.328175 MB)
+  True compression ratio: 2.07783x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.21121e+06 ns
+  [2/5] OneDimArray (Baseline)        : 1.20837e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 1.08214e+06 ns
+  [4/5] OneDimArray (V-reorder)       : 1.02182e+06 ns
+  [5/5] OneDimArray (E&V-reorder)     : 979490 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 839695 ns
+  [2/5] OneDimArray (Baseline)        : 873319 ns
+  [3/5] OneDimArray (E-reorder)       : 647412 ns
+  [4/5] OneDimArray (V-reorder)       : 984328 ns
+  [5/5] OneDimArray (E&V-reorder)     : 785450 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.6091e+06 ns
+  [2/5] OneDimArray (Baseline)        : 1.22096e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 1.08269e+06 ns
+  [4/5] OneDimArray (V-reorder)       : 1.1861e+06 ns
+  [5/5] OneDimArray (E&V-reorder)     : 899882 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: qna-math
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 8842976 bytes (8.43332 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 4969296 bytes (4.73909 MB)
+  True compression ratio: 1.77952x
+
+--- 2. E-reorder ---
+  Total memory: 4672040 bytes (4.4556 MB)
+  True compression ratio: 1.89274x
+
+--- 3. V-reorder ---
+  Total memory: 4963864 bytes (4.73391 MB)
+  True compression ratio: 1.78147x
+
+--- 4. E&V-reorder ---
+  Total memory: 4666460 bytes (4.45028 MB)
+  True compression ratio: 1.89501x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 8.26686e+06 ns
+  [2/5] OneDimArray (Baseline)        : 7.49383e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 5.49472e+06 ns
+  [4/5] OneDimArray (V-reorder)       : 5.19526e+06 ns
+  [5/5] OneDimArray (E&V-reorder)     : 3.82339e+06 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.47808e+07 ns
+  [2/5] OneDimArray (Baseline)        : 1.29415e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 1.2611e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 1.2734e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.24097e+07 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 9.77762e+07 ns
+  [2/5] OneDimArray (Baseline)        : 7.00997e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 6.40996e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 7.38658e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 6.67121e+07 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: email-eu
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 14398464 bytes (13.7314 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 7350956 bytes (7.01042 MB)
+  True compression ratio: 1.95872x
+
+--- 2. E-reorder ---
+  Total memory: 6759544 bytes (6.4464 MB)
+  True compression ratio: 2.13009x
+
+--- 3. V-reorder ---
+  Total memory: 7347884 bytes (7.00749 MB)
+  True compression ratio: 1.95954x
+
+--- 4. E&V-reorder ---
+  Total memory: 6753988 bytes (6.4411 MB)
+  True compression ratio: 2.13185x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.27557e+07 ns
+  [2/5] OneDimArray (Baseline)        : 1.42964e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 1.21455e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 1.60609e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.58156e+07 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.66099e+07 ns
+  [2/5] OneDimArray (Baseline)        : 1.56087e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 1.25925e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 1.56093e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.25684e+07 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 2.16108e+07 ns
+  [2/5] OneDimArray (Baseline)        : 2.01472e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 1.97267e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 1.98795e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.95051e+07 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: citation-hepth
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 14307312 bytes (13.6445 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 7947040 bytes (7.57889 MB)
+  True compression ratio: 1.80033x
+
+--- 2. E-reorder ---
+  Total memory: 7701096 bytes (7.34434 MB)
+  True compression ratio: 1.85783x
+
+--- 3. V-reorder ---
+  Total memory: 7818424 bytes (7.45623 MB)
+  True compression ratio: 1.82995x
+
+--- 4. E&V-reorder ---
+  Total memory: 7578500 bytes (7.22742 MB)
+  True compression ratio: 1.88788x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 2.91327e+07 ns
+  [2/5] OneDimArray (Baseline)        : 3.03856e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 3.40094e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 2.86824e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 3.28518e+07 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 2.4849e+07 ns
+  [2/5] OneDimArray (Baseline)        : 2.23373e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 2.18939e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 2.21957e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 2.08948e+07 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 8.23759e+07 ns
+  [2/5] OneDimArray (Baseline)        : 7.0604e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 7.48582e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 6.92041e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 7.4247e+07 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: qna-server
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 27566392 bytes (26.2894 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 14970444 bytes (14.2769 MB)
+  True compression ratio: 1.84139x
+
+--- 2. E-reorder ---
+  Total memory: 14351312 bytes (13.6865 MB)
+  True compression ratio: 1.92083x
+
+--- 3. V-reorder ---
+  Total memory: 14913992 bytes (14.2231 MB)
+  True compression ratio: 1.84836x
+
+--- 4. E&V-reorder ---
+  Total memory: 14292648 bytes (13.6305 MB)
+  True compression ratio: 1.92871x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 4.95193e+07 ns
+  [2/5] OneDimArray (Baseline)        : 7.43273e+06 ns
+  [3/5] OneDimArray (E-reorder)       : 1.64042e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 2.64093e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.89769e+07 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.13932e+08 ns
+  [2/5] OneDimArray (Baseline)        : 4.51046e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 4.48953e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 4.83815e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 4.3885e+07 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 7.74365e+08 ns
+  [2/5] OneDimArray (Baseline)        : 3.41083e+08 ns
+  [3/5] OneDimArray (E-reorder)       : 3.06104e+08 ns
+  [4/5] OneDimArray (V-reorder)       : 3.41946e+08 ns
+  [5/5] OneDimArray (E&V-reorder)     : 3.01756e+08 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
+
+==========================================================================
+                   BENCHMARKING DATASET: bitcoin-elliptic
+==========================================================================
+
+[PHASE 1/3] Generating 1D-Array Formats (Preprocessing)...
+  -> 1. Generating Baseline (Unordered)...
+  -> 2. Generating E-reorder (Hyperedge-only optimization)...
+  -> 3. Generating V-reorder (Vertex-only optimization)...
+  -> 4. Generating E&V-reorder (Dual optimization)...
+  [OK] Preprocessing complete.
+
+[PHASE 2/3] Measuring Memory Footprint...
+--------------------------------------------------------------------------
+=== [CONTROL GROUP] Original Memory (AdjList) ===
+  Original memory (AdjList): 59742728 bytes (56.9751 MB)
+
+=== [EXPERIMENTAL GROUP] 1D-Array Compression ===
+--- 1. Baseline ---
+  Total memory: 30983504 bytes (29.5482 MB)
+  True compression ratio: 1.92821x
+
+--- 2. E-reorder ---
+  Total memory: 30775040 bytes (29.3494 MB)
+  True compression ratio: 1.94127x
+
+--- 3. V-reorder ---
+  Total memory: 28638872 bytes (27.3122 MB)
+  True compression ratio: 2.08607x
+
+--- 4. E&V-reorder ---
+  Total memory: 28421648 bytes (27.105 MB)
+  True compression ratio: 2.10201x
+
+[PHASE 3/3] Benchmarking Algorithm Execution Times...
+==========================================================================
+  ALGORITHM: BFS
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.18052e+07 ns
+  [2/5] OneDimArray (Baseline)        : 1.02692e+07 ns
+  [3/5] OneDimArray (E-reorder)       : 1.35787e+07 ns
+  [4/5] OneDimArray (V-reorder)       : 5.19543e+06 ns
+  [5/5] OneDimArray (E&V-reorder)     : 7.07772e+06 ns
+
+==========================================================================
+  ALGORITHM: PR
+==========================================================================
+  [1/5] AdjList (Traditional)         : 1.76907e+08 ns
+  [2/5] OneDimArray (Baseline)        : 1.62473e+08 ns
+  [3/5] OneDimArray (E-reorder)       : 1.3993e+08 ns
+  [4/5] OneDimArray (V-reorder)       : 9.94392e+07 ns
+  [5/5] OneDimArray (E&V-reorder)     : 9.97502e+07 ns
+
+==========================================================================
+  ALGORITHM: SCC
+==========================================================================
+  [1/5] AdjList (Traditional)         : 2.53427e+09 ns
+  [2/5] OneDimArray (Baseline)        : 1.86376e+09 ns
+  [3/5] OneDimArray (E-reorder)       : 1.79813e+09 ns
+  [4/5] OneDimArray (V-reorder)       : 1.31932e+09 ns
+  [5/5] OneDimArray (E&V-reorder)     : 1.23621e+09 ns
+
+==========================================================================
+                       BENCHMARK COMPLETE
+==========================================================================
